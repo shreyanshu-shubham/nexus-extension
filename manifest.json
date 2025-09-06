@@ -1,0 +1,11 @@
+{
+    "manifest_version":3,
+    "name":"Nexus",
+    "version":"0.1-dev",
+    "description": "Multi-tool entention",
+    "permissions":[
+        "storage",
+        "tabs"
+    ],
+    "host_permission":["https://*.youtube.com"]
+}
